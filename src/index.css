@@ -196,6 +196,12 @@ input[type="search"] {
     line-height: 1.2;
   }
 
+  span.pr-author {
+    font-size: 0.85em;
+    color: #444;
+    margin-top: 0.25rem;
+  }
+
   span.pr-price {
     font-weight: bold;
     font-size: 0.9em;

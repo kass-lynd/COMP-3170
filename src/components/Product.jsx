@@ -1,4 +1,4 @@
-export default function Product({ image, name, price, isbn, url, onToggleSelect, selected }) {
+export default function Product({ image, name, price, author, isbn, url, onToggleSelect, selected }) {
     const detailsUrl = url || `https://itbook.store/books/${isbn}`;
 
     function handleToggle() {
@@ -17,6 +17,7 @@ export default function Product({ image, name, price, isbn, url, onToggleSelect,
 
             <p>
                 <span className='pr-name'>{name}</span>
+                <span className='pr-author'>{author || 'Unknown author'}</span>
                 <span className='pr-price'>{price}</span>
                 <a href={detailsUrl} target='_blank' rel='noopener noreferrer' className='pr-link' onClick={(e) => e.stopPropagation()}>
                     View Details
